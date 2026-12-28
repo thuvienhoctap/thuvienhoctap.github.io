@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Thư Viện Học Tập">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="52%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="24%" cy="18%" r="62%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="starHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#f59e0b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="pageLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="pageRight" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1e3a8a" flood-opacity="0.32"/>
+    </filter>
+    <clipPath id="cardClip"><rect x="0" y="0" width="512" height="512" rx="112" ry="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="512" height="512" rx="112" ry="112" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="512" height="512" fill="url(#topGlow)"/>
+    <circle cx="430" cy="86" r="110" fill="#ffffff" fill-opacity="0.06"/>
+    <circle cx="72" cy="442" r="128" fill="#ffffff" fill-opacity="0.05"/>
+    <circle cx="256" cy="148" r="84" fill="url(#starHalo)"/>
+    <g filter="url(#softShadow)">
+      <path d="M98 214 C158 192 214 202 256 232 C298 202 354 192 414 214 C422 217 428 225 428 234 L428 366 C428 377 418 385 407 382 C352 367 302 372 256 398 C210 372 160 367 105 382 C94 385 84 377 84 366 L84 234 C84 225 90 217 98 214 Z" fill="#1e3a8a" fill-opacity="0.45"/>
+      <path d="M108 196 C164 176 218 188 256 220 L256 376 C214 348 164 344 108 360 C100 362 94 356 94 348 L94 212 C94 204 100 199 108 196 Z" fill="url(#pageLeft)"/>
+      <path d="M404 196 C348 176 294 188 256 220 L256 376 C298 348 348 344 404 360 C412 362 418 356 418 348 L418 212 C418 204 412 199 404 196 Z" fill="url(#pageRight)"/>
+      <path d="M132 240 C166 232 200 237 228 252" stroke="#93c5fd" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <path d="M132 276 C166 268 200 273 228 288" stroke="#bfdbfe" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <path d="M132 312 C160 306 186 309 210 319" stroke="#bfdbfe" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <path d="M380 240 C346 232 312 237 284 252" stroke="#93c5fd" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <path d="M380 276 C346 268 312 273 284 288" stroke="#bfdbfe" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <path d="M380 312 C352 306 326 309 302 319" stroke="#bfdbfe" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <path d="M256 220 L256 376" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+      <path d="M240 364 L272 364 L272 426 L256 411 L240 426 Z" fill="url(#ribbonGrad)"/>
+    </g>
+    <path d="M256 76 C262 118 282 138 324 144 C282 150 262 170 256 212 C250 170 230 150 188 144 C230 138 250 118 256 76 Z" fill="url(#starGrad)"/>
+    <path d="M256 112 C259 131 267 139 286 144 C267 149 259 157 256 176 C253 157 245 149 226 144 C245 139 253 131 256 112 Z" fill="#ffffff" fill-opacity="0.72"/>
+    <path d="M174 106 C177 120 182 125 196 128 C182 131 177 136 174 150 C171 136 166 131 152 128 C166 125 171 120 174 106 Z" fill="#fef08a"/>
+    <path d="M338 106 C341 118 346 123 358 126 C346 129 341 134 338 146 C335 134 330 129 318 126 C330 123 335 118 338 106 Z" fill="#fde047"/>
+  </g>
+</svg>
